@@ -1,0 +1,57 @@
+body {
+    background: linear-gradient(135deg, #232526 0%, #1a2980 100%);
+    color: #fff;
+    text-align: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    margin-top: 32px;
+    margin-bottom: 8px;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 8px #222, 0 0 8px #1a2980;
+}
+
+#level-info {
+    font-size: 22px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #fdc830;
+    text-shadow: 1px 1px 6px #232526;
+}
+
+#game-over {
+    font-size: 32px;
+    color: #ff5e62;
+    margin-top: 30px;
+    font-weight: bold;
+    text-shadow: 2px 2px 12px #232526;
+}
+
+#restart-btn {
+    margin-top: 20px;
+    padding: 9px 32px;
+    font-size: 20px;
+    background: linear-gradient(90deg, #fdc830, #f37335);
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    box-shadow: 0 2px 8px #111;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+#restart-btn:hover {
+    background: linear-gradient(90deg, #f37335, #fdc830);
+}
+
+#pong {
+    background: radial-gradient(ellipse at center, #485563 0%, #29323c 100%);
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 0 32px #181818, 0 0 0 2px #1a2980;
+    border-radius: 16px;
+    border: none;
+}
